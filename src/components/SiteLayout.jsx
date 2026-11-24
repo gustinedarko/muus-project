@@ -78,7 +78,7 @@ function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© 2026 MUUS INTERNATIONAL SDN BHD LTD. ALL RIGHTS RESERVED.</span>
+        <span>© 2026 MUUS INTERNATIONAL SDN BHD LTD. ALL RIGHTS RESERVED. DEVELOPED BY <a href="https://thedarkostudio.com/" className="footer-bottom-a" target="_blank">Darko Studio</a></span>
         <a href="#top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           BACK TO TOP ↑
         </a>

@@ -535,10 +535,10 @@ button {
   max-width: 390px
 }
 
-.service-plus {
+/* .service-plus {
   color: var(--gold);
   font-size: 17px
-}
+} */
 
 .team {
   padding: 100px 0
@@ -926,6 +926,15 @@ button {
   font-size: 9px;
   letter-spacing: 1px;
   color: #888
+}
+
+.footer-bottom .footer-bottom-a {
+  color: #333;
+  font-weight: 700
+}
+
+.footer-bottom-a:hover {
+  text-decoration: underline
 }
 
 .footer-bottom a {

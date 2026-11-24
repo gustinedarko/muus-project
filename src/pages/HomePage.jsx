@@ -58,7 +58,7 @@ export function HomePage() {
               <h3>{s.title}</h3>
               <p>{s.description}</p>
             </div>
-            <span className="service-plus">↗</span>
+            {/* <span className="service-plus">↗</span> */}
           </article>)}
         </div>
         <Link className="btn btn-light section-more" to="/services">

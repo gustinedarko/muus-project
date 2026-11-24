@@ -11,7 +11,8 @@ export function ServicesPage() {
         <SectionHeading eyebrow="WHAT WE DO" title="DRIVING DEVELOPMENT ACROSS MULTIPLE SECTORS" copy="MUUS's areas of business interest span infrastructure, healthcare, property, logistics, trade and strategic partnerships." />
         <div className="services-page-grid">{services.map(s =>
           <article key={s.number}><span>{s.number}</span>
-            <div><h3>{s.title}</h3><p>{s.description}</p></div><b>↗</b>
+            <div><h3>{s.title}</h3><p>{s.description}</p></div>
+            {/* <b>↗</b> */}
           </article>
         )}
         </div>
