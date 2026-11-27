@@ -72,9 +72,9 @@ function Footer() {
         <div>
           <h4>CONTACT</h4>
           <p>Accra, Ghana, West Africa</p>
-          <a className="footer-link" href="mailto:info@mgroup.com">info@mgroup.com</a>
-          <a className="footer-link" href="mailto:ceo@mgroup.com">ceo@mgroup.com</a>
-          <a className="footer-link" href="tel:+233272022222">+233 27 202 2222</a>
+          <a className="footer-link" href="mailto:info@muusgroup.com">info@muusgroup.com</a>
+          <a className="footer-link" href="mailto:ceo@muusgroup.com">ceo@muusgroup.com</a>
+          <a className="footer-link" href="tel:+233559961480">+233 55 996 1480</a>
         </div>
       </div>
       <div className="footer-bottom">

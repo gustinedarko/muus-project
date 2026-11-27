@@ -94,7 +94,7 @@ export const services = [
 
 export const team = [
   {
-    name: 'DR. MUMUNI SEIDU',
+    name: ' HIS HIGHNESS DR. MUMUNI SEIDU',
     role: 'PRESIDENT / CHAIRMAN / CEO',
     image: img('photo-1702726771451-5da363048f2f', 800)
   },

@@ -23,7 +23,7 @@ export function ServicesPage() {
       <div className="container">
         <SectionHeading eyebrow="OUR PEOPLE" title="LEADERSHIP & MANAGEMENT" copy="Official leadership profiles will be added as verified information is provided." />
         <div className="team-grid">{[
-          ['DR. MUMA CANN', 'PRESIDENT / CHAIRMAN / CEO', 'photo-1702726771451-5da363048f2f'],
+          ['HIS HIGHNESS DR. MUMUNI SEIDU', 'PRESIDENT / CHAIRMAN / CEO', 'photo-1702726771451-5da363048f2f'],
           ['TEAM MEMBER', 'PROFILE TO BE PROVIDED', 'photo-1629740936456-4b990c27e503'],
           ['TEAM MEMBER', 'PROFILE TO BE PROVIDED', 'photo-1588347300869-4e8709274b1b']
         ].map(([n, r, i]) =>

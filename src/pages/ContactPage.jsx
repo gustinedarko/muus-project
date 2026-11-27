@@ -19,21 +19,21 @@ export function ContactPage() {
             <SectionHeading eyebrow="CONTACT MUUS" title="LET’S START A CONVERSATION" copy="Whether you are exploring a strategic partnership, discussing an investment opportunity or seeking further information about our projects, we welcome the opportunity to connect." />
             <div className="contact-detail">
               <span>ADDRESS</span>
-              <p>P.O. Box AD 9632,<br />Accra, Ghana,<br />West Africa</p>
+              <p>P.O. Box CT 3124,<br />Accra, Ghana,<br />West Africa</p>
             </div>
             <div className="contact-detail">
               <span>EMAIL</span>
               <p>
-                <a href="mailto:g@gmail.com">g@gmail.com</a><br />
-                <a href="mailto:info@mgroup.com">info@mgroup.com</a><br />
-                <a href="mailto:ceo@mgroup.com">ceo@mgroup.com</a>
+                <a href="mailto:g@gmail.com">govmuus@gmail.com</a><br />
+                <a href="mailto:info@muusgroup.com">info@muusgroup.com</a><br />
+                <a href="mailto:ceo@muusgroup.com">ceo@muusgroup.com</a>
               </p>
             </div>
             <div className="contact-detail">
               <span>TELEPHONE</span>
-              <p><a href="tel:+233272022222">+233 27 202 2222</a><br />
-                <a href="tel:+233559911111">+233 55 991 1111</a><br />
-                <a href="tel:+233530000000">+233 53 000 0000</a>
+              <p><a href="tel:+233559961480">+233 55 996 1480</a><br />
+                <a href="tel:+233272001673">+233 27 200 1673</a><br />
+                <a href="tel:+233530061336">+233 53 006 1336</a>
               </p>
             </div>
           </div>
